@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32"
+    href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products-section">
+
+      <h1>Desserts</h1>
+
+      <div class="products-grid" id="productsGrid">
+
+        <!-- Products generated with JavaScript -->
+
+      </div>
+
+    </section>
+
+    <!-- CART SECTION -->
+
+    <aside class="cart">
+
+      <h2>Your Cart (<span id="cartCount">0</span>)</h2>
+
+      <div id="cartContent">
+
+        <div class="empty-cart">
+          <img src="./assets/images/illustration-empty-cart.svg"
+            alt="">
+          <p>Your added items will appear here</p>
+        </div>
+
+      </div>
+
+    </aside>
+
+  </main>
+
+  <!-- ORDER CONFIRMATION MODAL -->
+
+  <div class="modal-overlay" id="orderModal" hidden>
+
+    <div class="modal">
+
+      <img
+        src="./assets/images/icon-order-confirmed.svg"
+        alt=""
+        class="confirmed-icon">
+
+      <h2>Order Confirmed</h2>
+
+      <p class="modal-subtitle">
+        We hope you enjoy your food!
+      </p>
+
+      <div id="orderSummary"></div>
+
+      <button class="new-order-btn" id="newOrderBtn">
+        Start New Order
+      </button>
+
+    </div>
+
+  </div>
+
+  <footer class="attribution">
+
+    Challenge by
+    <a href="https://www.frontendmentor.io?ref=challenge"
+      target="_blank">Frontend Mentor</a>.
+
+    Coded by <a href="#">Your Name</a>.
+
+  </footer>
+
+</body>
+</html>
